@@ -21,8 +21,10 @@ A basic "Hello World" program in Q#, serving as a starting point for quantum pro
 
 ## Prerequisites
 
-- [.NET Core SDK](https://dotnet.microsoft.com/download) (version 6.0 or higher)
-- [Microsoft Quantum Development Kit](https://docs.microsoft.com/azure/quantum/)
+- [.NET 6 SDK](https://dotnet.microsoft.com/download/dotnet/6.0) (these projects target `net6.0`)
+- The project files pin the legacy `Microsoft.Quantum.Sdk/0.28.302812`; restore requires access to its NuGet packages.
+
+> These are legacy Q# samples. The repository does not currently configure Azure Quantum workspace submission or a hardware target. The `--target ionq.qpu` example below is not supported by the checked-in projects.
 
 ## Getting Started
 

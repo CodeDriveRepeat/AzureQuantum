@@ -89,3 +89,5 @@ To execute programs on real quantum hardware, authenticate with Azure Quantum:
    ```
    
 This runs the quantum algorithm on real quantum hardware!
+
+[View this repository on GitDiagram](https://gitdiagram.com/CodeDriveRepeat/AzureQuantum)

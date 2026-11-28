@@ -71,25 +71,8 @@ If you're new to quantum computing, here's a suggested order to explore these pr
 - [Azure Quantum](https://azure.microsoft.com/services/quantum/)
 - [Q# Samples Repository](https://github.com/microsoft/Quantum)
 
-To execute programs on real quantum hardware, authenticate with Azure Quantum:
+## Running on Azure Quantum
 
-# Sign in to Azure
-
-   ```bash
-    az login
-   ```
-# Set up Azure Quantum workspace
-
-   ```bash
-    az quantum workspace set --resource-group YOUR_RESOURCE_GROUP --workspace-name YOUR_WORKSPACE
-   ```
-
-# Submit a job
-
-   ```bash
-    dotnet run -- --target ionq.qpu
-   ```
-   
-This runs the quantum algorithm on real quantum hardware!
+The projects in this repository are standalone Q# console applications. Their checked-in project files do not include Azure Quantum workspace configuration or a cloud job submission client, so `dotnet run` runs the sample locally and does not submit it to quantum hardware. Use the current [Azure Quantum documentation](https://learn.microsoft.com/azure/quantum/) to create or update a project for cloud submission.
 
 [View this repository on GitDiagram](https://gitdiagram.com/CodeDriveRepeat/AzureQuantum)
